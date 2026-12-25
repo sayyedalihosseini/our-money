@@ -84,6 +84,7 @@ textarea{min-height:88px}
 .item{padding:10px 16px}.item div:first-child{display:flex;justify-content:space-between;gap:12px}
 .empty{padding:24px 16px;color:var(--mu)}.empty .btn{margin-top:12px;color:var(--tx)}
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--bd);display:flex;justify-content:center;padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:2}
+nav[hidden]{display:none!important}
 nav button{flex:1;max-width:120px;border:0;background:none;color:var(--mu);font-size:12px;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border-radius:10px;padding:0}
 nav button[aria-current=page]{color:var(--pri);font-weight:600}
 dialog{border:0;padding:0;background:var(--bg);color:var(--tx);width:100%;max-width:520px;max-height:92dvh;margin:auto auto 0;border-radius:16px 16px 0 0;overscroll-behavior:contain}
